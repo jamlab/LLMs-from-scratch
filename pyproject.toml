@@ -28,6 +28,7 @@ dependencies = [
   "pandas>=2.2.1",
   "pip>=25.0.1",
   "pytest>=9.1.1",
+  "pympler>=1.1",
 ]
 
 [tool.uv.sources]
